@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyratelimit"
+version = "0.1.0"
+description = "Five rate-limiting algorithms (token bucket, leaky bucket, fixed & sliding window) in one thread-safe, zero-dependency library."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Bhupendra Gurjar", email = "bgurjar05.bg@gmail.com" }]
+keywords = ["rate-limiting", "token-bucket", "sliding-window", "throttling", "concurrency", "system-design"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/bhupendra05/pyratelimit"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
